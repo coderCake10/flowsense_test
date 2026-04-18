@@ -1,0 +1,20 @@
+# --- OS & IDE Files ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# --- Django ---
+**/__pycache__/
+**/*.py[cod]
+**/db.sqlite3
+**/media/
+**/.env
+**/venv/
+
+# --- React ---
+**/node_modules/
+**/build/
+**/dist/
+**/.env.local
+**/npm-debug.log*

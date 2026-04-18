@@ -1,0 +1,36 @@
+/* MapAnnotation.module.css */
+.page { display:flex; flex-direction:column; flex:1; overflow:hidden; }
+.pageHeader { display:flex; align-items:center; justify-content:space-between; padding:20px 28px 16px; flex-shrink:0; }
+.pageTitle { font-size:22px; font-weight:800; letter-spacing:-0.5px; }
+.pageSub   { font-size:11px; color:var(--fs-text-3); margin-top:2px; }
+.headerActions { display:flex; gap:8px; }
+.toolbar { height:40px; background:var(--fs-white); border-bottom:1px solid var(--fs-border); border-top:1px solid var(--fs-border); display:flex; align-items:center; gap:8px; padding:0 14px; flex-shrink:0; }
+.toolHint { font-size:11px; color:var(--fs-text-3); margin-left:4px; font-style:italic; }
+.canvasWrap { flex:1; display:flex; overflow:hidden; }
+.toolstrip { width:44px; background:var(--fs-deep); display:flex; flex-direction:column; align-items:center; padding:10px 0; gap:4px; flex-shrink:0; }
+.toolBtn { width:32px; height:32px; border-radius:7px; background:transparent; border:none; color:rgba(255,255,255,0.45); display:flex; align-items:center; justify-content:center; cursor:pointer; font-size:15px; transition:background var(--fs-transition), color var(--fs-transition); position:relative; }
+.toolBtn:hover { background:rgba(255,255,255,0.09); color:rgba(255,255,255,0.85); }
+.toolBtn--active { background:rgba(169,181,223,0.22); color:white; }
+.toolBtn--active::before { content:''; position:absolute; left:0; top:6px; bottom:6px; width:2px; background:var(--fs-lavender); border-radius:0 2px 2px 0; }
+.toolDivider { width:24px; height:1px; background:rgba(255,255,255,0.1); margin:6px 0; }
+.workspace { flex:1; background:#F0F2F8; background-image:radial-gradient(circle at 20% 20%,rgba(169,181,223,0.18) 0%,transparent 60%),radial-gradient(circle at 80% 80%,rgba(45,51,107,0.07) 0%,transparent 60%); position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+.workspace::before { content:''; position:absolute; inset:0; background-image:radial-gradient(circle,rgba(45,51,107,0.12) 1px,transparent 1px); background-size:28px 28px; pointer-events:none; }
+.workspaceLabel { position:absolute; top:20px; left:24px; font-size:10px; font-weight:800; letter-spacing:2px; text-transform:uppercase; color:rgba(45,51,107,0.3); font-family:var(--fs-font-mono); }
+.floorGrid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; padding:32px; width:100%; max-width:680px; }
+.roomBlock { aspect-ratio:1.4; background:rgba(45,51,107,0.10); border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:9px; font-weight:700; color:var(--fs-indigo); cursor:pointer; transition:background var(--fs-transition), transform 0.1s; position:relative; border:1.5px solid transparent; }
+.roomBlock:hover { background:rgba(45,51,107,0.20); transform:scale(1.03); }
+.roomBlock--hot      { background:rgba(240,112,112,0.22); color:#C0392B; border-color:rgba(240,112,112,0.3); }
+.roomBlock--warm     { background:rgba(240,168,64,0.22);  color:#B07A10; border-color:rgba(240,168,64,0.3); }
+.roomBlock--selected { background:var(--fs-indigo) !important; color:white; box-shadow:0 2px 8px rgba(45,51,107,0.3); }
+.nodeDot { width:10px; height:10px; border-radius:50%; background:var(--fs-info); border:2px solid white; position:absolute; top:4px; right:4px; animation:pulse-ring 2s infinite; }
+.treePanel { width:200px; background:var(--fs-white); border-left:1px solid var(--fs-border); display:flex; flex-direction:column; overflow:hidden; flex-shrink:0; }
+.treePanelHeader { padding:12px 14px; border-bottom:1px solid var(--fs-border); font-size:12px; font-weight:700; display:flex; align-items:center; justify-content:space-between; flex-shrink:0; }
+.treeBody { flex:1; overflow-y:auto; padding:6px 0; }
+.treeFloor { border-bottom:1px solid var(--fs-border); }
+.treeFloorLabel { display:flex; align-items:center; gap:6px; padding:8px 12px; font-size:11px; font-weight:600; cursor:pointer; color:var(--fs-text); }
+.treeFloorLabel:hover { background:var(--fs-surface); }
+.treeNodeItem { display:flex; align-items:center; justify-content:space-between; padding:5px 12px 5px 28px; font-size:11px; color:var(--fs-text-2); cursor:pointer; transition:background var(--fs-transition); }
+.treeNodeItem:hover { background:var(--fs-surface); }
+.roomDetail { position:absolute; bottom:16px; left:60px; background:white; border-radius:var(--fs-radius-md); border:1px solid var(--fs-border); box-shadow:var(--fs-shadow-md); padding:14px 16px; min-width:200px; z-index:10; }
+.toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--fs-indigo); color:white; padding:10px 22px; border-radius:var(--fs-radius-pill); font-size:13px; font-weight:600; box-shadow:var(--fs-shadow-md); display:flex; align-items:center; gap:8px; z-index:100; animation:toastIn 0.3s ease; }
+@keyframes toastIn { from { opacity:0; transform:translateX(-50%) translateY(10px); } to { opacity:1; transform:translateX(-50%) translateY(0); } }

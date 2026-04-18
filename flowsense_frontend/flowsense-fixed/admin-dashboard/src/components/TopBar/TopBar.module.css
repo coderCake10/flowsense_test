@@ -1,0 +1,16 @@
+/* TopBar.module.css */
+.topbar { height:56px; background:var(--fs-white); border-bottom:1px solid var(--fs-border); display:flex; align-items:center; justify-content:space-between; padding:0 28px; flex-shrink:0; position:sticky; top:0; z-index:5; }
+.breadcrumb { display:flex; align-items:center; gap:6px; font-size:12px; }
+.breadcrumbRoot { color:var(--fs-text-3); }
+.breadcrumbSep   { color:var(--fs-border); }
+.breadcrumbCurrent { font-weight:700; color:var(--fs-text); }
+.right { display:flex; align-items:center; gap:16px; }
+.time  { font-family:var(--fs-font-mono); font-size:13px; font-weight:500; color:var(--fs-text-2); }
+.liveDot  { width:7px; height:7px; border-radius:50%; background:var(--fs-success); box-shadow:0 0 6px var(--fs-success); animation:pulse-ring 2s infinite; }
+.liveLabel { font-size:11px; font-weight:700; color:var(--fs-success); }
+.iconBtn { position:relative; width:34px; height:34px; border-radius:8px; background:transparent; border:1px solid var(--fs-border); display:flex; align-items:center; justify-content:center; color:var(--fs-text-3); cursor:pointer; transition:background var(--fs-transition); }
+.iconBtn:hover { background:var(--fs-surface); }
+.notifBadge { position:absolute; top:-4px; right:-4px; min-width:16px; height:16px; background:var(--fs-danger); border-radius:8px; font-size:9px; font-weight:800; color:#fff; display:flex; align-items:center; justify-content:center; padding:0 4px; border:2px solid #fff; }
+.kioskPill { display:flex; align-items:center; gap:6px; background:rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.25); border-radius:var(--fs-radius-pill); padding:4px 12px; font-size:11px; font-weight:700; color:var(--fs-success); }
+.kioskPillDot { width:6px; height:6px; border-radius:50%; background:var(--fs-success); box-shadow:0 0 5px var(--fs-success); }
+.avatar { width:30px; height:30px; background:var(--fs-shadow-blue); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:800; color:#fff; cursor:pointer; }

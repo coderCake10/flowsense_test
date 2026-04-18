@@ -1,0 +1,33 @@
+/* TopBar.module.css */
+.topbar {
+  height: var(--fs-topbar-h); flex-shrink: 0;
+  background: var(--fs-deep);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  z-index: var(--fs-z-topbar);
+}
+.logo { display: flex; align-items: center; gap: 10px; }
+.logoMark {
+  width: 32px; height: 32px;
+  background: linear-gradient(135deg, var(--fs-shadow-blue), var(--fs-lavender));
+  border-radius: 9px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 900; color: #fff; flex-shrink: 0;
+}
+.logoImg { width:80px; height:80px; border-radius:20px; object-fit:contain; filter:drop-shadow(0 8px 32px rgba(237, 237, 237, 0.55)); }
+.logoName { font-family: var(--fs-font-display); font-size: 19px; font-weight: 800; color: #fff; letter-spacing: -0.5px; }
+
+.location { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; color: rgba(169,181,223,0.5); letter-spacing: 2px; text-transform: uppercase; }
+.right { display: flex; align-items: center; gap: 18px; }
+.clock { font-family: var(--fs-font-mono); font-size: 15px; font-weight: 500; color: #fff; letter-spacing: 1px; }
+.homeBtn {
+  height: 32px; padding: 0 14px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--fs-radius-sm);
+  color: rgba(255,255,255,0.6); font-size: 11px; font-weight: 600;
+  cursor: pointer; display: flex; align-items: center; gap: 5px;
+  transition: background var(--fs-transition);
+}
+.homeBtn:hover { background: rgba(255,255,255,0.13); color: rgba(255,255,255,0.85); }

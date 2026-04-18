@@ -1,0 +1,36 @@
+{
+  "name": "flowsense-kiosk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FlowSense indoor navigation kiosk — touchscreen public display",
+  "dependencies": {
+    "@react-three/drei": "^9.112.0",
+    "@react-three/fiber": "^8.17.10",
+    "axios": "^1.15.0",
+    "bootstrap": "^5.3.3",
+    "framer-motion": "^11.11.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1",
+    "three": "^0.167.0",
+    "zustand": "^4.5.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead"
+    ],
+    "development": [
+      "last 1 chrome version"
+    ]
+  }
+}

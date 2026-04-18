@@ -1,0 +1,75 @@
+/* ============================================================
+   global.css — Base reset, Google Fonts, keyframes, utilities
+   
+   CSS import order enforced in index.js:
+     1. tokens.css              (--fs-* vars)
+     2. bootstrap.min.css       (BS base)
+     3. bootstrap-overrides.css (remap --bs-*)
+     4. global.css              (this file)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@700;800&display=swap');
+
+/* ── Reset ──────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--fs-font-body);
+  background: var(--fs-deep);
+  color: var(--fs-text);
+  /* Disable text selection on kiosk touchscreen */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+button, input, textarea, select {
+  font-family: var(--fs-font-body);
+}
+
+/* ── Keyframes ──────────────────────────────────────────── */
+@keyframes fs-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.6; transform: scale(1.2); }
+}
+
+@keyframes fs-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.25; }
+}
+
+@keyframes fs-float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+@keyframes fs-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Utility Classes ────────────────────────────────────── */
+.fs-font-mono    { font-family: var(--fs-font-mono) !important; }
+.fs-font-display { font-family: var(--fs-font-display) !important; }
+.fs-text-muted   { color: var(--fs-text-3) !important; }
+.fs-bg-deep      { background: var(--fs-deep) !important; }
+
+/* Live status indicator dot */
+.fs-glow-dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--fs-success);
+  box-shadow: 0 0 8px var(--fs-success);
+  animation: fs-pulse 2s ease-in-out infinite;
+}
+.fs-glow-dot--sm { width: 6px; height: 6px; }

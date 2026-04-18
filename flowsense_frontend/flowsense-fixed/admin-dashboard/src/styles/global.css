@@ -1,0 +1,35 @@
+/* admin-dashboard/src/styles/global.css
+   Same fonts/reset as kiosk but overflow is allowed (admin scrolls).
+*/
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--fs-font-body);
+  background: var(--fs-surface);
+  color: var(--fs-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Admin allows overflow (unlike kiosk which is always fullscreen) */
+body { overflow: hidden; }
+
+a    { text-decoration: none; color: inherit; }
+button { font-family: var(--fs-font-body); cursor: pointer; }
+
+::-webkit-scrollbar       { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--fs-border); border-radius: 4px; }
+
+/* Shared keyframes */
+@keyframes pulse-ring {
+  0%,100% { box-shadow: 0 0 0 2px var(--fs-success); }
+  50%      { box-shadow: 0 0 0 5px rgba(34,197,94,0.25); }
+}
+@keyframes fs-spin { to { transform: rotate(360deg); } }
+
+/* Utility */
+.fs-mono  { font-family: var(--fs-font-mono) !important; }
+.fs-muted { color: var(--fs-text-3) !important; }

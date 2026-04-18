@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!--
+      viewport: user-scalable=no prevents accidental pinch-zoom on touchscreen kiosk.
+      maximum-scale=1 locks the display to 1:1 for 1920x1080 target resolution.
+    -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <meta name="theme-color" content="#1E2249" />
+    <title>FlowSense — Navigation Kiosk</title>
+    <!--
+      PLACEHOLDER: Replace logo.png with the official FlowSense / AUF logo.
+      File location: kiosk/public/logo.png
+    -->
+    <link rel="icon" href="%PUBLIC_URL%/logo.png" />
+    <style>
+      /* Prevent white flash before React mounts */
+      body { background: #1E2249; margin: 0; }
+    </style>
+  </head>
+  <body>
+    <noscript>FlowSense Navigation Kiosk requires JavaScript.</noscript>
+    <div id="root"></div>
+    <!--
+      KIOSK DEPLOYMENT NOTE:
+      Build with: npm run build
+      Serve with: npx serve -s build -p 3000
+      Launch Chrome kiosk mode:
+        chromium-browser --kiosk --noerrdialogs --disable-infobars http://localhost:3000
+    -->
+  </body>
+</html>

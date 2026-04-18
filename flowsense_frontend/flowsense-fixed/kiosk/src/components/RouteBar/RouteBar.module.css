@@ -1,0 +1,17 @@
+/* RouteBar.module.css */
+.routeBar { height:var(--fs-routebar-h); flex-shrink:0; background:var(--fs-deep); border-top:1px solid rgba(255,255,255,0.05); display:flex; align-items:center; padding:0 28px; gap:20px; }
+.idleMsg { width:100%; display:flex; align-items:center; justify-content:center; gap:10px; color:rgba(169,181,223,0.28); font-size:13px; font-weight:600; letter-spacing:1px; }
+.content { width:100%; display:flex; align-items:center; gap:18px; }
+.stat { display:flex; flex-direction:column; align-items:center; min-width:64px; }
+.statVal { font-family:var(--fs-font-mono); font-size:22px; font-weight:700; color:#fff; line-height:1; }
+.statLabel { font-size:9px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--fs-text-3); margin-top:3px; }
+.divider { width:1px; height:38px; background:rgba(255,255,255,0.06); flex-shrink:0; }
+.steps { flex:1; display:flex; align-items:center; gap:7px; overflow-x:auto; padding:4px 0; }
+.stepWrap { display:flex; align-items:center; gap:7px; flex-shrink:0; }
+.stepPill { height:30px; padding:0 13px; border-radius:var(--fs-radius-pill) !important; font-size:11px !important; font-weight:600 !important; white-space:nowrap; display:flex; align-items:center; gap:5px; border:1px solid rgba(255,255,255,0.07); background:rgba(255,255,255,0.05); color:rgba(255,255,255,0.48); }
+.stepPill--active { background:var(--fs-indigo); border-color:var(--fs-shadow-blue); color:#fff; }
+.stepPill--navigating { background:rgba(34,197,94,0.18); border-color:rgba(34,197,94,0.38); color:#22C55E; }
+.stepArrow { color:rgba(169,181,223,0.22); font-size:12px; flex-shrink:0; }
+.activeDot { width:6px; height:6px; border-radius:50%; background:var(--fs-success); box-shadow:0 0 6px var(--fs-success); }
+.startBtn { height:50px !important; padding:0 26px !important; border-radius:var(--fs-radius-md) !important; font-size:14px !important; font-weight:700 !important; flex-shrink:0; background:linear-gradient(135deg,var(--fs-shadow-blue),#4F5FD4) !important; border:none !important; box-shadow:var(--fs-shadow-glow) !important; display:flex !important; align-items:center !important; gap:8px !important; }
+.stopBtn  { height:50px !important; padding:0 20px !important; border-radius:var(--fs-radius-md) !important; font-size:13px !important; font-weight:600 !important; flex-shrink:0; background:rgba(248,113,113,0.1) !important; border-color:rgba(248,113,113,0.25) !important; color:#F87171 !important; display:flex !important; align-items:center !important; gap:6px !important; }

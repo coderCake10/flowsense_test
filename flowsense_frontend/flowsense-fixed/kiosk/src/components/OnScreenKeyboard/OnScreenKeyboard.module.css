@@ -1,0 +1,68 @@
+/* OnScreenKeyboard.module.css
+   Full QWERTY on-screen keyboard for touchscreen kiosk.
+   Slides up from the bottom when the search field is tapped.
+   WHY custom keyboard: browser native keyboards behave unpredictably
+   in kiosk/fullscreen mode and cannot be styled. */
+
+.backdrop {
+  position: fixed; inset: 0; z-index: 500;
+}
+
+.keyboard {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 501;
+  background: var(--fs-deep);
+  border-top: 1px solid rgba(169,181,223,0.12);
+  padding: 14px 20px 20px;
+  box-shadow: 0 -20px 60px rgba(0,0,0,0.5);
+  user-select: none;
+}
+
+/* ── Preview bar ─────────────────────────────────────────── */
+.previewBar { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; padding: 0 4px; }
+.previewLabel { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--fs-text-3); flex-shrink: 0; }
+.previewValue {
+  flex: 1; font-size: 18px; font-weight: 600; color: #fff;
+  min-height: 28px; border-bottom: 2px solid var(--fs-shadow-blue);
+  padding-bottom: 2px; letter-spacing: 0.3px;
+}
+.previewValue::after {
+  content: ''; display: inline-block; width: 2px; height: 20px;
+  background: var(--fs-lavender); margin-left: 3px; vertical-align: middle;
+  animation: fs-blink 1s step-end infinite;
+}
+.previewPlaceholder { color: var(--fs-text-3); font-size: 15px; font-weight: 400; }
+.closeBtn {
+  height: 36px; padding: 0 16px;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--fs-radius-sm); color: rgba(255,255,255,0.6);
+  font-family: var(--fs-font-body); font-size: 12px; font-weight: 600;
+  cursor: pointer; flex-shrink: 0; transition: background var(--fs-transition);
+}
+.closeBtn:hover { background: rgba(255,255,255,0.14); }
+
+/* ── Key rows ────────────────────────────────────────────── */
+.rows { display: flex; flex-direction: column; gap: 8px; }
+.row  { display: flex; justify-content: center; gap: 6px; }
+
+/* ── Base key ────────────────────────────────────────────── */
+.key {
+  height: 52px; min-width: 52px; padding: 0 10px;
+  border-radius: var(--fs-radius-sm);
+  border: 1px solid rgba(169,181,223,0.12);
+  background: rgba(255,255,255,0.06); color: #fff;
+  font-family: var(--fs-font-body); font-size: 17px; font-weight: 600;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  transition: background var(--fs-transition), transform 0.08s;
+  flex-shrink: 0;
+}
+.key:active, .key--pressed { background: var(--fs-indigo); border-color: var(--fs-shadow-blue); transform: scale(0.93); }
+.key:hover { background: rgba(255,255,255,0.10); }
+
+/* ── Special key variants ────────────────────────────────── */
+.key--space { flex: 1; max-width: 380px; font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--fs-text-3); }
+.key--wide  { min-width: 82px; font-size: 13px; font-weight: 700; }
+.key--backspace { min-width: 82px; background: rgba(248,113,113,0.08); border-color: rgba(248,113,113,0.15); color: #F87171; font-size: 20px; }
+.key--backspace:hover { background: rgba(248,113,113,0.16); }
+.key--shift   { background: rgba(120,134,199,0.10); border-color: rgba(120,134,199,0.2); color: var(--fs-lavender); }
+.key--clear   { min-width: 82px; background: rgba(248,113,113,0.08); border-color: rgba(248,113,113,0.15); color: #F87171; font-size: 12px; font-weight: 700; }
+.key--numbers { background: rgba(120,134,199,0.10); border-color: rgba(120,134,199,0.2); color: var(--fs-lavender); font-size: 12px; font-weight: 700; }

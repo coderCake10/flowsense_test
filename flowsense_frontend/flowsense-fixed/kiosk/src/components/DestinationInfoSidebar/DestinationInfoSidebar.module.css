@@ -1,0 +1,94 @@
+/* kiosk/src/components/DestinationInfoSidebar/DestinationInfoSidebar.module.css */
+.sidebar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  bottom: 20px;
+  width: 380px;
+  background: rgba(0, 0, 0, 0.75); /* Translucent Black */
+  backdrop-filter: blur(15px);     /* Glassmorphism effect */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  z-index: 2000;
+  color: #fff;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.closeBtn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: none;
+  color: #A9B5DF;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.closeBtn:hover {
+  background: rgba(239, 68, 68, 0.2);
+  color: #EF4444;
+}
+
+.categoryLabel {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #3B82F6;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 32px; /* Bigger font as requested */
+  font-weight: 800;
+  margin: 0;
+  color: #FCD34D; /* FlowSense Gold */
+  line-height: 1.1;
+}
+
+.separator {
+  width: 40px;
+  height: 4px;
+  background: #FCD34D;
+  margin: 24px 0;
+  border-radius: 2px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #A9B5DF;
+  margin-bottom: 30px;
+}
+
+.metaGrid {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.metaItem label {
+  display: block;
+  font-size: 9px;
+  color: var(--fs-text-3);
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.metaItem span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}

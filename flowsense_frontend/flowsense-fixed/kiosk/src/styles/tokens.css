@@ -1,0 +1,76 @@
+/* ============================================================
+   tokens.css — FlowSense Design System Tokens
+   
+   All color, typography, spacing, and radius values live here.
+   Import this BEFORE bootstrap so --fs-* vars are defined first.
+   
+   Naming convention: --fs-<category>-<variant>
+   ============================================================ */
+
+:root {
+  /* ── Core Palette ──────────────────────────────────────── */
+  --fs-deep:         #1E2249;   /* darkest bg, sidebar, attract screen   */
+  --fs-indigo:       #2D336B;   /* primary brand colour                  */
+  --fs-indigo-hover: #3A4180;   /* hover state for primary               */
+  --fs-lavender:     #A9B5DF;   /* secondary accent, labels              */
+  --fs-shadow-blue:  #7886C7;   /* glow effects, active states           */
+  --fs-surface:      #F4F5FC;   /* page background (light screens)       */
+  --fs-white:        #FFFFFF;
+  --fs-border:       #E4E7F5;
+
+  /* ── Text ──────────────────────────────────────────────── */
+  --fs-text:   #1C1F3A;
+  --fs-text-2: #5A5F82;
+  --fs-text-3: #9499BB;         /* placeholder, muted labels             */
+
+  /* ── Semantic Status ───────────────────────────────────── */
+  --fs-success: #22C55E;
+  --fs-warning: #FACC15;
+  --fs-danger:  #F87171;
+  --fs-info:    #2778FB;
+
+  /* ── Typography ────────────────────────────────────────── */
+  /*
+    Fonts loaded via Google Fonts in global.css.
+    - Syne: display headings (logo, page titles)
+    - Plus Jakarta Sans: body text, UI labels
+    - JetBrains Mono: numeric data, timestamps, room codes
+  */
+  --fs-font-display: 'Syne', sans-serif;
+  --fs-font-body:    'Plus Jakarta Sans', sans-serif;
+  --fs-font-mono:    'JetBrains Mono', monospace;
+
+  /* ── Border Radius ─────────────────────────────────────── */
+  --fs-radius-sm:   8px;
+  --fs-radius-md:   12px;
+  --fs-radius-lg:   16px;
+  --fs-radius-xl:   24px;
+  --fs-radius-pill: 100px;
+
+  /* ── Shadows ───────────────────────────────────────────── */
+  --fs-shadow-sm:   0 2px 8px rgba(45, 51, 107, 0.06);
+  --fs-shadow-md:   0 4px 20px rgba(45, 51, 107, 0.12);
+  --fs-shadow-lg:   0 12px 40px rgba(0, 0, 0, 0.3);
+  --fs-shadow-glow: 0 6px 20px rgba(79, 95, 212, 0.35);
+
+  /* ── Transitions ───────────────────────────────────────── */
+  --fs-transition: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Z-index Scale ─────────────────────────────────────── */
+  --fs-z-overlay: 100;
+  --fs-z-topbar:  10;
+  --fs-z-toast:   999;
+
+  /* ── Layout Constants ──────────────────────────────────── */
+  --fs-topbar-h:   58px;
+  --fs-routebar-h: 88px;
+  --fs-panel-w:    320px;
+
+  /* ── Crowd Level Colours ───────────────────────────────── */
+  --fs-crowd-low-color:  #22C55E;
+  --fs-crowd-low-bg:     rgba(34,197,94,0.12);
+  --fs-crowd-mid-color:  #FACC15;
+  --fs-crowd-mid-bg:     rgba(250,204,21,0.12);
+  --fs-crowd-high-color: #F87171;
+  --fs-crowd-high-bg:    rgba(248,113,113,0.12);
+}

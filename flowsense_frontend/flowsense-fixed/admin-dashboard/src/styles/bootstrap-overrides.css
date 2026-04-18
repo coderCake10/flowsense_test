@@ -1,0 +1,69 @@
+/* ============================================================
+   bootstrap-overrides.css
+   
+   Remaps Bootstrap 5.3.3 CSS variables to FlowSense tokens.
+   Import AFTER bootstrap/dist/css/bootstrap.min.css.
+   
+   Why we override instead of customise Bootstrap's Sass:
+   React Scripts (CRA) does not expose Sass variable overrides
+   without ejecting. CSS variable overrides achieve the same
+   result at runtime with no build step needed.
+   ============================================================ */
+
+:root {
+  --bs-primary:          var(--fs-indigo);
+  --bs-primary-rgb:      45, 51, 107;
+  --bs-secondary:        var(--fs-shadow-blue);
+  --bs-success:          var(--fs-success);
+  --bs-warning:          var(--fs-warning);
+  --bs-danger:           var(--fs-danger);
+  --bs-info:             var(--fs-info);
+  --bs-body-font-family: var(--fs-font-body);
+  --bs-body-bg:          var(--fs-surface);
+  --bs-body-color:       var(--fs-text);
+  --bs-border-color:     var(--fs-border);
+  --bs-border-radius:    var(--fs-radius-sm);
+  --bs-border-radius-lg: var(--fs-radius-md);
+}
+
+/* ── .btn-primary ───────────────────────────────────────── */
+.btn-primary {
+  background-color: var(--fs-indigo);
+  border-color:     var(--fs-indigo);
+  font-family:      var(--fs-font-body);
+  font-weight:      700;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--fs-indigo-hover);
+  border-color:     var(--fs-indigo-hover);
+  box-shadow:       var(--fs-shadow-glow);
+}
+
+/* ── .btn-outline-primary ───────────────────────────────── */
+.btn-outline-primary {
+  color:        var(--fs-indigo);
+  border-color: var(--fs-indigo);
+  font-family:  var(--fs-font-body);
+  font-weight:  600;
+}
+.btn-outline-primary:hover {
+  background-color: var(--fs-indigo);
+  border-color:     var(--fs-indigo);
+}
+
+/* ── .form-control ──────────────────────────────────────── */
+.form-control {
+  font-family:   var(--fs-font-body);
+  border-color:  var(--fs-border);
+  border-radius: var(--fs-radius-sm);
+}
+.form-control:focus {
+  border-color: var(--fs-shadow-blue);
+  box-shadow:   0 0 0 3px rgba(120, 134, 199, 0.2);
+}
+
+/* ── Scrollbar ──────────────────────────────────────────── */
+::-webkit-scrollbar        { width: 4px; height: 4px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: var(--fs-border); border-radius: 4px; }

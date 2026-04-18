@@ -1,0 +1,24 @@
+/* Settings.module.css */
+.page { padding:32px 36px; overflow-y:auto; flex:1; }
+.pageTitle { font-size:26px; font-weight:800; letter-spacing:-0.5px; margin-bottom:6px; }
+.pageSub   { font-size:12px; color:var(--fs-text-3); margin-bottom:28px; }
+.tabBar  { display:flex; border-bottom:1.5px solid var(--fs-border); margin-bottom:28px; }
+.tabItem { height:44px; padding:0 20px; display:flex; align-items:center; font-size:12px; font-weight:500; color:var(--fs-text-3); cursor:pointer; border-bottom:2.5px solid transparent; margin-bottom:-1.5px; transition:color var(--fs-transition), border-color var(--fs-transition); background:none; border-top:none; border-left:none; border-right:none; }
+.tabItem:hover { color:var(--fs-text-2); }
+.tabItem--active { color:var(--fs-indigo); font-weight:700; border-bottom-color:var(--fs-indigo); }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.toggleWrap { display:flex; align-items:center; justify-content:space-between; padding:11px 0; border-bottom:1px solid var(--fs-border); }
+.toggleWrap:last-child { border-bottom:none; }
+.toggleLabel { font-size:12.5px; font-weight:500; }
+.toggleSub   { font-size:11px; color:var(--fs-text-3); margin-top:2px; }
+.toggle { width:38px; height:21px; border-radius:var(--fs-radius-pill); cursor:pointer; position:relative; transition:background var(--fs-transition); border:none; flex-shrink:0; }
+.toggle::after { content:''; position:absolute; top:3px; left:3px; width:15px; height:15px; background:white; border-radius:50%; box-shadow:0 1px 2px rgba(45,51,107,0.2); transition:transform var(--fs-transition); }
+.toggle--on  { background:var(--fs-indigo); }
+.toggle--on::after { transform:translateX(17px); }
+.toggle--off { background:#C8CEEA; }
+.inputGroup { margin-bottom:16px; }
+.inputLabel { font-size:11px; font-weight:700; letter-spacing:0.5px; color:var(--fs-text-2); margin-bottom:6px; text-transform:uppercase; display:block; }
+.inputField { width:100%; height:38px; padding:0 12px; border-radius:var(--fs-radius-sm); border:1.5px solid var(--fs-border); background:white; font-family:var(--fs-font-body); font-size:13px; color:var(--fs-text); transition:border-color var(--fs-transition), box-shadow var(--fs-transition); outline:none; }
+.inputField:focus { border-color:var(--fs-shadow-blue); box-shadow:0 0 0 3px rgba(120,134,199,0.15); }
+.bridgeStatus { display:flex; align-items:center; gap:10px; padding:14px 16px; background:var(--fs-surface); border-radius:8px; border:1px solid var(--fs-border); margin-bottom:14px; }
+.bridgeDot { width:10px; height:10px; border-radius:50%; flex-shrink:0; }

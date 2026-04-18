@@ -1,0 +1,21 @@
+/* Analytics.module.css */
+.page { padding:28px 36px; overflow-y:auto; flex:1; }
+.pageHeader { display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; }
+.pageTitle { font-size:26px; font-weight:800; letter-spacing:-0.5px; }
+.pageSub   { font-size:12px; color:var(--fs-text-3); margin-top:2px; }
+.headerActions { display:flex; gap:8px; }
+.statsStrip { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-bottom:20px; }
+.layout { display:grid; grid-template-columns:1fr 340px; gap:20px; }
+.rightCol { display:flex; flex-direction:column; gap:16px; }
+.heatmapCanvas { flex:1; min-height:260px; background:linear-gradient(160deg,#E8EBF5 0%,#F0F2FB 100%); border-radius:10px; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; border:1px solid var(--fs-border); }
+.hm3dGrid   { perspective:700px; }
+.hm3dLayers { transform:rotateX(28deg) rotateY(-12deg); transform-style:preserve-3d; display:flex; flex-direction:column; gap:4px; }
+.hm3dLabel  { position:absolute; top:12px; left:14px; font-size:10px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--fs-text-2); background:rgba(255,255,255,0.85); padding:4px 10px; border-radius:6px; border:1px solid var(--fs-border); }
+.hm3dLegend { position:absolute; bottom:14px; right:14px; background:rgba(255,255,255,0.9); border-radius:8px; padding:8px 12px; border:1px solid var(--fs-border); }
+.heatCell { width:52px; border-radius:4px 4px 0 0; border:1px solid rgba(255,255,255,0.2); cursor:pointer; transition:transform 0.2s; display:flex; align-items:flex-end; justify-content:center; padding-bottom:3px; }
+.heatCell:hover { transform:translateY(-4px) scale(1.04); z-index:5; }
+.dataTable { width:100%; border-collapse:collapse; }
+.dataTable th { font-size:9px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--fs-text-3); padding:8px 12px; text-align:left; border-bottom:1px solid var(--fs-border); }
+.dataTable td { padding:10px 12px; font-size:12.5px; border-bottom:1px solid var(--fs-border); color:var(--fs-text); }
+.dataTable tr:last-child td { border-bottom:none; }
+.dataTable tr:hover td { background:var(--fs-surface); }
